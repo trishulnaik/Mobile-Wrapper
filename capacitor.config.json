@@ -1,0 +1,26 @@
+{
+  "appId": "com.gameplan.mobile",
+  "appName": "GamePlanMobile",
+  "webDir": "www",
+  "server": {
+    "url": "https://gameplan-nu.vercel.app/",
+    "cleartext": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#000000",
+      "showSpinner": true,
+      "spinnerColor": "#8B5A2B"
+    }
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "scheme": "GamePlanMobile"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}
